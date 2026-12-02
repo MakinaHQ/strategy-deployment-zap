@@ -32,6 +32,16 @@ The zap calls the core and periphery factories on its own behalf, so the **deplo
 accessManager.grantRole(STRATEGY_DEPLOYMENT_ROLE, <deployed-zap-address>, 0)
 ```
 
+### Staging
+
+On a staging core and periphery, deployed with `SKIP_AM_SETUP=true`, every function stays restricted to the `ADMIN_ROLE`, so the zap must be granted the `ADMIN_ROLE` instead:
+
+```solidity
+accessManager.grantRole(ADMIN_ROLE, <deployed-zap-address>, 0)
+```
+
+The `HubCoreFactory` does not hold the `ADMIN_ROLE` there either, so the machine input files below must set `setupAMFunctionRoles` to `false`.
+
 ## Machine Creation
 
 Creating a Machine through the zap is a two-phase, timelocked operation:

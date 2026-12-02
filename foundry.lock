@@ -6,10 +6,10 @@
     }
   },
   "lib/makina-core": {
-    "rev": "9a44b295cf14c0a25f65eb006f44bdd0c97408be"
+    "rev": "17754af1838e6ca9297fedf49aa88add11149df1"
   },
   "lib/makina-periphery": {
-    "rev": "51e42001130046213c87fec5ee7a3ade01c99077"
+    "rev": "2f8460c48332e3ef5a1b4417af10b394d5b2d2fc"
   },
   "lib/openzeppelin-contracts-upgradeable": {
     "tag": {
